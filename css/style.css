@@ -124,7 +124,7 @@ ul {
 }
 
 .hero h1 {
-    font-size: 4rem;
+    font-size: 2rem;
     margin-bottom: 20px;
 }
 
@@ -347,7 +347,11 @@ ul {
 @media (max-width: 768px) {
 
     .hero h1 {
-        font-size: 2.6rem;
+        font-size: 1.8rem;
+    }
+
+    .hero p {
+        font-size: 1.1rem;
     }
 
     .about .container {
